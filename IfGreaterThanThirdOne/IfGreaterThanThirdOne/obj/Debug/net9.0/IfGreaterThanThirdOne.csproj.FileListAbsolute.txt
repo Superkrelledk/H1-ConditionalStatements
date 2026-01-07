@@ -1,0 +1,14 @@
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\obj\Debug\net9.0\IfGreaterThanThirdOne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\obj\Debug\net9.0\IfGreaterThanThirdOne.AssemblyInfoInputs.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\obj\Debug\net9.0\IfGreaterThanThirdOne.AssemblyInfo.cs
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\obj\Debug\net9.0\IfGreaterThanThirdOne.csproj.CoreCompileInputs.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\bin\Debug\net9.0\IfGreaterThanThirdOne.exe
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\bin\Debug\net9.0\IfGreaterThanThirdOne.deps.json
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\bin\Debug\net9.0\IfGreaterThanThirdOne.runtimeconfig.json
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\bin\Debug\net9.0\IfGreaterThanThirdOne.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\bin\Debug\net9.0\IfGreaterThanThirdOne.pdb
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\obj\Debug\net9.0\IfGreaterThanThirdOne.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\obj\Debug\net9.0\refint\IfGreaterThanThirdOne.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\obj\Debug\net9.0\IfGreaterThanThirdOne.pdb
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\obj\Debug\net9.0\IfGreaterThanThirdOne.genruntimeconfig.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfGreaterThanThirdOne\IfGreaterThanThirdOne\obj\Debug\net9.0\ref\IfGreaterThanThirdOne.dll

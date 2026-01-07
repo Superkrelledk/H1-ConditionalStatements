@@ -1,0 +1,14 @@
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\obj\Debug\net9.0\DivisibleByTwoOrThree.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\obj\Debug\net9.0\DivisibleByTwoOrThree.AssemblyInfoInputs.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\obj\Debug\net9.0\DivisibleByTwoOrThree.AssemblyInfo.cs
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\obj\Debug\net9.0\DivisibleByTwoOrThree.csproj.CoreCompileInputs.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\bin\Debug\net9.0\DivisibleByTwoOrThree.exe
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\bin\Debug\net9.0\DivisibleByTwoOrThree.deps.json
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\bin\Debug\net9.0\DivisibleByTwoOrThree.runtimeconfig.json
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\bin\Debug\net9.0\DivisibleByTwoOrThree.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\bin\Debug\net9.0\DivisibleByTwoOrThree.pdb
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\obj\Debug\net9.0\DivisibleByTwoOrThree.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\obj\Debug\net9.0\refint\DivisibleByTwoOrThree.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\obj\Debug\net9.0\DivisibleByTwoOrThree.pdb
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\obj\Debug\net9.0\DivisibleByTwoOrThree.genruntimeconfig.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\DivisibleByTwoOrThree\DivisibleByTwoOrThree\obj\Debug\net9.0\ref\DivisibleByTwoOrThree.dll

@@ -1,0 +1,14 @@
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.AssemblyInfoInputs.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.AssemblyInfo.cs
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.csproj.CoreCompileInputs.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\bin\Debug\net9.0\AbsoluteValue.exe
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\bin\Debug\net9.0\AbsoluteValue.deps.json
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\bin\Debug\net9.0\AbsoluteValue.runtimeconfig.json
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\bin\Debug\net9.0\AbsoluteValue.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\bin\Debug\net9.0\AbsoluteValue.pdb
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\obj\Debug\net9.0\refint\AbsoluteValue.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.pdb
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\obj\Debug\net9.0\AbsoluteValue.genruntimeconfig.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\AbsoluteValue\obj\Debug\net9.0\ref\AbsoluteValue.dll

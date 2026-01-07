@@ -1,0 +1,14 @@
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\obj\Debug\net9.0\IfYearIsLeap.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\obj\Debug\net9.0\IfYearIsLeap.AssemblyInfoInputs.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\obj\Debug\net9.0\IfYearIsLeap.AssemblyInfo.cs
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\obj\Debug\net9.0\IfYearIsLeap.csproj.CoreCompileInputs.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\bin\Debug\net9.0\IfYearIsLeap.exe
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\bin\Debug\net9.0\IfYearIsLeap.deps.json
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\bin\Debug\net9.0\IfYearIsLeap.runtimeconfig.json
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\bin\Debug\net9.0\IfYearIsLeap.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\bin\Debug\net9.0\IfYearIsLeap.pdb
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\obj\Debug\net9.0\IfYearIsLeap.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\obj\Debug\net9.0\refint\IfYearIsLeap.dll
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\obj\Debug\net9.0\IfYearIsLeap.pdb
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\obj\Debug\net9.0\IfYearIsLeap.genruntimeconfig.cache
+C:\Users\u50716\Desktop\ConditionalStatementsC#Exercises\IfYearIsLeap\IfYearIsLeap\obj\Debug\net9.0\ref\IfYearIsLeap.dll
